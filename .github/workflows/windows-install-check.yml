@@ -12,9 +12,6 @@ name: windows-install-check
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/windows-install-check.yml'
 
 jobs:
   install-and-run:
