@@ -1125,3 +1125,9 @@ code.sha::-webkit-scrollbar-track { background: transparent; }
 .ai-file-note { margin: 0.8rem 0 0; padding: 0.7rem 0.9rem; border: 1px solid rgba(242,184,75,0.4);
   border-radius: 10px; background: rgba(242,184,75,0.1); color: var(--amber); font-size: 0.92rem; }
 html[data-theme="light"] .ai-file-note { color: #8A5A00; border-color: rgba(138,90,0,0.35); background: rgba(138,90,0,0.10); }
+
+button.card--theme { display: block; width: 100%; text-align: start; font: inherit; color: inherit; cursor: pointer; }
+
+/* the theme panel reads a --card token that is never defined, so the panel background
+   fell back to transparent and the page showed through it; use the surface colour instead */
+.theme-panel { background: var(--surface); }

@@ -904,22 +904,72 @@
                 panel.addEventListener("click", function(e) {
                     if (e.target === panel) panel.close();
                 });
+                var openFromHash = function() {
+                    var hm = /^#theme-(\d+)$/.exec(location.hash || "");
+                    if (hm) openTheme(hm[1]);
+                };
+                openFromHash();
+                window.addEventListener("hashchange", openFromHash);
             }
         }
         var featured = document.getElementById("featuredThemes");
         if (featured) {
             var ar = root.getAttribute("lang") === "ar";
+            var fPanel = document.getElementById("featuredThemePanel");
+            var fTitle = document.getElementById("featuredThemeTitle");
+            var fDesc = document.getElementById("featuredThemeDesc");
+            var fAcc = document.getElementById("featuredThemeAcc");
+            var openFeatured = function(t) {
+                if (!fPanel) return;
+                if (fTitle) fTitle.textContent = t.name || "";
+                if (fDesc) {
+                    fDesc.innerHTML = "";
+                    var d = ar ? t.description_ar || t.description : t.description;
+                    if (d) {
+                        var p = document.createElement("p");
+                        p.textContent = d;
+                        if (ar) {
+                            p.setAttribute("lang", "ar");
+                            p.setAttribute("dir", "rtl");
+                        }
+                        fDesc.appendChild(p);
+                    }
+                }
+                if (fAcc) {
+                    fAcc.innerHTML = "";
+                    (t.colors || []).forEach(function(hex) {
+                        var item = el("span", "theme-swatch-item");
+                        var sw = el("span", "theme-swatch");
+                        sw.style.background = hex;
+                        item.appendChild(sw);
+                        item.appendChild(el("span", "theme-swatch-hex", hex));
+                        fAcc.appendChild(item);
+                    });
+                }
+                if (!fPanel.open) fPanel.showModal();
+            };
             DATA.themes.slice(0, 4).forEach(function(t) {
-                var card = el("div", "card card--theme");
+                var card = el("button", "card card--theme");
+                card.type = "button";
+                card.setAttribute("aria-haspopup", "dialog");
                 card.appendChild(mockDesktop(t, {
                     height: 110
                 }));
                 card.appendChild(el("h3", null, t.name));
-                var note = ar ? t.note_ar || t.note : t.note;
-                if (note) card.appendChild(el("p", null, note));
+                card.addEventListener("click", function() {
+                    openFeatured(t);
+                });
                 featured.appendChild(card);
             });
-            document.addEventListener("dsx:lang", function() {});
+            if (fPanel) {
+                var fClose = document.getElementById("featuredThemeClose");
+                if (fClose) fClose.addEventListener("click", function() {
+                    fPanel.close();
+                });
+                fPanel.addEventListener("click", function(e) {
+                    if (e.target === fPanel) fPanel.close();
+                });
+            }
         }
     }
     if (document.readyState === "loading") {
