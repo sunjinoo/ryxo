@@ -237,13 +237,18 @@
   </div>
 </section>
 
-<dialog class="theme-panel" id="featuredThemePanel" aria-labelledby="featuredThemeTitle">
-  <button type="button" class="theme-panel-close" id="featuredThemeClose" aria-label="Close"><span aria-hidden="true">×</span></button>
+<dialog class="theme-panel" id="themePanel" aria-labelledby="themePanelTitle">
+  <button type="button" class="theme-panel-close" id="themePanelClose" aria-label="Close"><span aria-hidden="true">×</span></button>
+  <div class="theme-panel-preview" id="themePanelPreview" hidden></div>
+  <figure class="theme-panel-figure" id="themePanelFigure" hidden><img id="themePanelImg" alt="" width="760" height="482"></figure>
   <div class="theme-panel-body">
-    <h2 id="featuredThemeTitle"></h2>
-    <div class="theme-panel-desc" id="featuredThemeDesc"></div>
+    <p class="theme-panel-num" id="themePanelNum" hidden></p>
+    <h2 id="themePanelTitle"></h2>
+    <p class="theme-panel-ar" id="themePanelAr" lang="ar" hidden></p>
+    <div class="theme-panel-desc" id="themePanelDesc" hidden></div>
     <dl class="theme-panel-facts">
-      <div><dt><span class="i18n" data-en="Accent colours">Accent colours</span></dt><dd id="featuredThemeAcc"></dd></div>
+      <div id="themePanelCatRow" hidden><dt><span class="i18n" data-en="Category">Category</span></dt><dd id="themePanelCat"></dd></div>
+      <div id="themePanelAccRow" hidden><dt><span class="i18n" data-en="Accent colours">Accent colours</span></dt><dd id="themePanelAcc"></dd></div>
     </dl>
   </div>
 </dialog>
