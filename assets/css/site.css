@@ -1132,10 +1132,8 @@ button.card--theme { display: block; width: 100%; text-align: start; font: inher
    fell back to transparent and the page showed through it; use the surface colour instead */
 .theme-panel { background: var(--surface); }
 
-/* drawn desktop previews and the shared theme panel */
-.card--theme .mock { border-radius: 10px; aspect-ratio: 16 / 10; }
-.theme-panel-preview { padding: 1.1rem 1.1rem 0; }
-.theme-panel-preview .mock { max-width: 380px; margin-inline: auto; aspect-ratio: 16 / 10; border-radius: 12px; }
-.theme-panel--compact { width: min(460px, 92vw); }
+/* real captures from the application, in the theme cards and the theme panel */
+.card--theme .card-shot { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; background: var(--surface-2); }
 .theme-panel-close { z-index: 2; }
-.theme-panel-preview[hidden], .theme-panel-facts[hidden], .theme-panel-desc[hidden], .theme-panel-num[hidden], .theme-panel-ar[hidden] { display: none; }
+.theme-panel--compact { width: min(460px, 92vw); }
+.theme-panel-facts[hidden], .theme-panel-desc[hidden], .theme-panel-num[hidden], .theme-panel-ar[hidden] { display: none; }

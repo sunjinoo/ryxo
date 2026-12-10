@@ -605,78 +605,25 @@
         wrap.appendChild(card);
         return wrap;
     }
-    function parseHex(h) {
-        var m = /^#?([0-9a-f]{6})$/i.exec(String(h || "").trim());
-        if (!m) return null;
-        var n = m[1];
-        return [ parseInt(n.slice(0, 2), 16), parseInt(n.slice(2, 4), 16), parseInt(n.slice(4, 6), 16) ];
+    function shotImg(src, cls) {
+        var img = document.createElement("img");
+        img.className = cls || "card-shot";
+        img.alt = "";
+        img.loading = "lazy";
+        img.decoding = "async";
+        img.addEventListener("error", function() {
+            if (img.parentNode) img.parentNode.removeChild(img);
+        });
+        img.src = src;
+        return img;
     }
-    function mixHex(a, b, t) {
-        var pa = parseHex(a), pb = parseHex(b);
-        if (!pa || !pb) return a;
-        var out = "#";
-        for (var i = 0; i < 3; i++) {
-            var v = Math.round(pa[i] + (pb[i] - pa[i]) * t);
-            out += ("0" + v.toString(16)).slice(-2);
-        }
-        return out;
+    function builtinShot(id) {
+        return (window.__DSX_ROOT || "") + "assets/img/themes/builtin/" + id + ".png";
     }
-    function mockDesktop(entry, opts) {
-        opts = opts || {};
-        var c = entry.colors || [];
-        var bg = c[0] || "#0b1020";
-        var surf = c[1] || bg;
-        var ac1 = c[2] || "#7c3aed";
-        var ac2 = c[3] || ac1;
-        var ink = c[4] || "#f4f4f8";
-        var m = el("div", "mock mock--gradient");
-        m.setAttribute("aria-hidden", "true");
-        m.style.setProperty("--mbg", bg);
-        m.style.setProperty("--msurf", surf);
-        m.style.setProperty("--msurf2", mixHex(surf, ink, 0.18));
-        m.style.setProperty("--maccent", ac1);
-        m.style.setProperty("--maccent2", ac2);
-        m.style.setProperty("--mink", ink);
-        m.style.setProperty("--mborder", "1px");
-        m.style.setProperty("--mradius", "10px");
-        m.style.setProperty("--mpad", "12px");
-        m.style.setProperty("--mshadow", "14px");
-        m.style.setProperty("--mfont", "inherit");
-        m.style.setProperty("--mup", "uppercase");
-        m.style.setProperty("--mchip", "3px");
-        if (opts.height) m.style.height = opts.height + "px";
-        var desk = el("div", "mock-desk");
-        var win = el("div", "mock-win mock-win--neon");
-        var tb = el("div", "mock-tb");
-        tb.appendChild(el("span", "mock-title", "RYXO"));
-        var btns = el("div", "mock-winbtns");
-        btns.appendChild(el("i"));
-        btns.appendChild(el("i"));
-        btns.appendChild(el("i"));
-        tb.appendChild(btns);
-        win.appendChild(tb);
-        var inner = el("div", "mock-in");
-        var side = el("div", "mock-side");
-        for (var s = 0; s < 5; s++) side.appendChild(el("i"));
-        inner.appendChild(side);
-        var main = el("div", "mock-main");
-        main.appendChild(el("span", "mock-h"));
-        main.appendChild(el("span", "mock-l"));
-        main.appendChild(el("span", "mock-l mock-l--s"));
-        var chips = el("div", "mock-chips");
-        chips.appendChild(el("b"));
-        chips.appendChild(el("b"));
-        main.appendChild(chips);
-        inner.appendChild(main);
-        win.appendChild(inner);
-        desk.appendChild(win);
-        var bar = el("div", "mock-bar");
-        bar.appendChild(el("i"));
-        bar.appendChild(el("i"));
-        bar.appendChild(el("i"));
-        desk.appendChild(bar);
-        m.appendChild(desk);
-        return m;
+    function catalogShot(n) {
+        var s = String(n);
+        if (s.length < 2) s = "0" + s;
+        return (window.__DSX_ROOT || "") + "assets/img/themes/view/" + s + ".png";
     }
     var panelReady = false;
     function initThemePanel() {
@@ -744,22 +691,15 @@
         if (accRow) accRow.hidden = !colors.length;
         var facts = panel.querySelector(".theme-panel-facts");
         if (facts) facts.hidden = !data.category && !colors.length;
-        var prev = document.getElementById("themePanelPreview");
-        if (prev) {
-            prev.innerHTML = "";
-            if (data.preview) {
-                prev.appendChild(mockDesktop(data.preview));
-                prev.hidden = false;
-            } else {
-                prev.hidden = true;
-            }
-        }
         var fig = document.getElementById("themePanelFigure");
         var img = document.getElementById("themePanelImg");
         if (fig && img) {
             if (data.shot) {
-                img.src = data.shot.indexOf("assets/") === 0 || data.shot.indexOf("/") === 0 ? data.shot : "assets/img/themes/" + data.shot;
-                img.alt = (data.name || "") + " theme on the desktop";
+                img.onerror = function() {
+                    fig.hidden = true;
+                };
+                img.src = data.shot;
+                img.alt = (data.name || "") + " in the running application";
                 fig.hidden = false;
             } else {
                 img.removeAttribute("src");
@@ -774,7 +714,7 @@
         var card = el("a", "skin");
         card.href = "skins/" + skin.id + ".html";
         var c = skin.colors || [];
-        card.appendChild(mockDesktop(skin));
+        card.appendChild(shotImg("assets/img/skins/shots/" + skin.id + ".png", "skin-shot"));
         var body = el("div", "skin-body");
         body.appendChild(el("div", "skin-name", skin.name));
         var meta = el("div", "skin-meta");
@@ -953,7 +893,7 @@
             card: function(t) {
                 var card = el("a", "skin");
                 card.href = "themes/" + t.id + ".html";
-                card.appendChild(mockDesktop(t));
+                card.appendChild(shotImg(builtinShot(t.id)));
                 var body = el("div", "skin-body");
                 body.appendChild(el("div", "skin-name", t.name));
                 var meta = el("div", "skin-meta");
@@ -1011,7 +951,7 @@
                         descAr: t.ar_desc,
                         colors: t.accents,
                         category: t.category,
-                        shot: t.shot
+                        shot: catalogShot(t.n)
                     });
                 };
                 cat.addEventListener("click", function(e) {
@@ -1040,7 +980,7 @@
                 var card = el("button", "card card--theme");
                 card.type = "button";
                 card.setAttribute("aria-haspopup", "dialog");
-                card.appendChild(mockDesktop(t));
+                card.appendChild(shotImg(builtinShot(t.id)));
                 card.appendChild(el("h3", null, t.name));
                 card.addEventListener("click", function() {
                     renderThemePanel({
@@ -1048,7 +988,7 @@
                         descEn: t.description,
                         descAr: t.description_ar,
                         colors: t.colors,
-                        preview: t
+                        shot: builtinShot(t.id)
                     });
                 });
                 featured.appendChild(card);
