@@ -1,5 +1,11 @@
 window.DSX_I18N = {
 "ar": {
+"Download build 64": "تنزيل البناء 64",
+"Build 64 has not yet been run on a Windows machine.": "لم يُشغَّل البناء 64 على جهاز ويندوز حتى الآن.",
+"Linux ships one package, the Infinity edition.": "لينكس يأتي بحزمة واحدة، نسخة Infinity.",
+"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "ويندوز بالبناء 64 بثلاث نسخ: Lite و Max و Infinity. ولينكس حزمة واحدة، نسخة Infinity.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "نعم. كل ملف في صفحة التنزيل، وبجانبه حجمه و sha256. ويندوز بالبناء 64 بثلاث نسخ، Lite و Max و Infinity، ولينكس حزمة واحدة، نسخة Infinity.",
+
 "20 skins in the library, each with its own palette, card and navigation treatment, header and hero style and type scale, and the theme catalogue.": "٢٠ سكينًا في المكتبة، لكل واحد لوحته ومعالجة بطاقاته وتنقله ونمط ترويسته وواجهته العلوية ومقياس خطه، وفهرس الثيمات.",
 "20 skins, and the theme catalogue": "20 سكينًا، وفهرس الثيمات",
 "20 skins, each with its own palette and surface treatment": "20 سكينًا، لكل واحد لوحته ومعالجة سطحه",
@@ -648,6 +654,12 @@ window.DSX_I18N = {
 "themes are in the build today, one editor": "ثيمًا في البناء اليوم، ومحرّر واحد"
 },
 "de": {
+"Download build 64": "Build 64 herunterladen",
+"Build 64 has not yet been run on a Windows machine.": "Build 64 wurde noch nicht auf einem Windows-Rechner ausgeführt.",
+"Linux ships one package, the Infinity edition.": "Linux kommt als ein Paket, die Infinity-Edition.",
+"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, Build 64, in drei Editionen: Lite, Max und Infinity. Linux als ein Paket, die Infinity-Edition.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Ja. Jede Datei steht auf der Download-Seite, mit ihrer Größe und ihrem sha256 daneben. Windows, Build 64, in drei Editionen, Lite, Max und Infinity, und Linux als ein Paket, die Infinity-Edition.",
+
 "2 files (shards)": "2 Dateien (Teile)",
 "2 packages": "2 Pakete",
 "2.28 or later": "2.28 oder neuer",
@@ -1582,6 +1594,12 @@ window.DSX_I18N = {
 "x86-64 with SSE2": "x86-64 mit SSE2"
 },
 "es": {
+"Download build 64": "Descargar la compilación 64",
+"Build 64 has not yet been run on a Windows machine.": "La compilación 64 todavía no se ha ejecutado en una máquina Windows.",
+"Linux ships one package, the Infinity edition.": "Linux se entrega en un solo paquete, la edición Infinity.",
+"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, compilación 64, en tres ediciones: Lite, Max e Infinity. Linux en un solo paquete, la edición Infinity.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Sí. Cada archivo está en la página de descarga, con su tamaño y su sha256 al lado. Windows, compilación 64, en tres ediciones, Lite, Max e Infinity, y Linux en un solo paquete, la edición Infinity.",
+
 "2 files (shards)": "2 archivos (fragmentos)",
 "2 packages": "2 paquetes",
 "2.28 or later": "2.28 o posterior",
@@ -2516,6 +2534,12 @@ window.DSX_I18N = {
 "x86-64 with SSE2": "x86-64 con SSE2"
 },
 "fr": {
+"Download build 64": "Télécharger la version 64",
+"Build 64 has not yet been run on a Windows machine.": "La version 64 n'a pas encore été exécutée sur une machine Windows.",
+"Linux ships one package, the Infinity edition.": "Linux est livré en un seul paquet, l'édition Infinity.",
+"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, version 64, en trois éditions : Lite, Max et Infinity. Linux en un seul paquet, l'édition Infinity.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Oui. Chaque fichier est sur la page de téléchargement, avec sa taille et son sha256 à côté. Windows, version 64, en trois éditions, Lite, Max et Infinity, et Linux en un seul paquet, l'édition Infinity.",
+
 "2 files (shards)": "2 fichiers (fragments)",
 "2 packages": "2 paquets",
 "2.28 or later": "2.28 ou plus récent",
@@ -3450,6 +3474,12 @@ window.DSX_I18N = {
 "x86-64 with SSE2": "x86-64 avec SSE2"
 },
 "pt-BR": {
+"Download build 64": "Baixar a compilação 64",
+"Build 64 has not yet been run on a Windows machine.": "A compilação 64 ainda não foi executada em uma máquina Windows.",
+"Linux ships one package, the Infinity edition.": "O Linux vem em um único pacote, a edição Infinity.",
+"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, compilação 64, em três edições: Lite, Max e Infinity. Linux em um único pacote, a edição Infinity.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Sim. Cada arquivo está na página de download, com o tamanho e o sha256 ao lado. Windows, compilação 64, em três edições, Lite, Max e Infinity, e Linux em um único pacote, a edição Infinity.",
+
 "1 file": "1 arquivo",
 "1 file today": "1 arquivo hoje",
 "106.6 MB after unpacking a Windows archive, 106.5 MB for the Linux one, plus the archive itself while you keep it.": "106,6 MB depois de descompactar um arquivo do Windows, 106,5 MB para o do Linux, mais o próprio arquivo enquanto você o mantiver.",
@@ -4553,6 +4583,12 @@ window.DSX_I18N = {
 "كل ما يوصف هنا هو البناء الذي يأتي باسم": "Tudo o que está descrito aqui é a compilação que sai como"
 },
 "zh-CN": {
+"Download build 64": "下载 64 版",
+"Build 64 has not yet been run on a Windows machine.": "64 版尚未在 Windows 机器上运行过。",
+"Linux ships one package, the Infinity edition.": "Linux 只有一个包，即 Infinity 版。",
+"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows 64 版有三个版本：Lite、Max 和 Infinity。Linux 只有一个包，即 Infinity 版。",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "可以。每个文件都在下载页上，旁边标有大小和 sha256。Windows 64 版有三个版本：Lite、Max 和 Infinity；Linux 只有一个包，即 Infinity 版。",
+
 "1 file": "1 个文件",
 "1 file today": "今天 1 个文件",
 "106.6 MB after unpacking a Windows archive, 106.5 MB for the Linux one, plus the archive itself while you keep it.": "解压 Windows 压缩包后为 106.6 MB，Linux 压缩包为 106.5 MB，另加你保留期间压缩包本身的大小。",

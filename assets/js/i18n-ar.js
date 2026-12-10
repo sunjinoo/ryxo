@@ -651,3 +651,8 @@ window.DSX_I18N["ar"] = window.DSX_AR;
 
 DSX_AR["Model levels"]="مستويات النموذج";
 DSX_AR["Classes in Infinity"]="الأصناف في Infinity";
+DSX_AR["Download build 64"]="تنزيل البناء 64";
+DSX_AR["Build 64 has not yet been run on a Windows machine."]="لم يُشغَّل البناء 64 على جهاز ويندوز حتى الآن.";
+DSX_AR["Linux ships one package, the Infinity edition."]="لينكس يأتي بحزمة واحدة، نسخة Infinity.";
+DSX_AR["Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition."]="ويندوز بالبناء 64 بثلاث نسخ: Lite و Max و Infinity. ولينكس حزمة واحدة، نسخة Infinity.";
+DSX_AR["Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition."]="نعم. كل ملف في صفحة التنزيل، وبجانبه حجمه و sha256. ويندوز بالبناء 64 بثلاث نسخ، Lite و Max و Infinity، ولينكس حزمة واحدة، نسخة Infinity.";

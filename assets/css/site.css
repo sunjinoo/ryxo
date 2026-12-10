@@ -1133,7 +1133,7 @@ button.card--theme { display: block; width: 100%; text-align: start; font: inher
 .theme-panel { background: var(--surface); }
 
 /* real captures from the application, in the theme cards and the theme panel */
-.card--theme .card-shot { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; background: var(--surface-2); }
+.card--theme .card-shot { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: var(--surface-2); }
 .theme-panel-close { z-index: 2; }
 .theme-panel--compact { width: min(460px, 92vw); }
 .theme-panel-facts[hidden], .theme-panel-desc[hidden], .theme-panel-num[hidden], .theme-panel-ar[hidden] { display: none; }

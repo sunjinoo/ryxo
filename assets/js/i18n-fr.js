@@ -936,3 +936,8 @@ window.DSX_I18N["fr"] = {
 
 DSX_FR["Model levels"]="Niveaux de modèle";
 DSX_FR["Classes in Infinity"]="Classes dans Infinity";
+DSX_FR["Download build 64"]="Télécharger la version 64";
+DSX_FR["Build 64 has not yet been run on a Windows machine."]="La version 64 n'a pas encore été exécutée sur une machine Windows.";
+DSX_FR["Linux ships one package, the Infinity edition."]="Linux est livré en un seul paquet, l'édition Infinity.";
+DSX_FR["Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition."]="Windows, version 64, en trois éditions : Lite, Max et Infinity. Linux en un seul paquet, l'édition Infinity.";
+DSX_FR["Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition."]="Oui. Chaque fichier est sur la page de téléchargement, avec sa taille et son sha256 à côté. Windows, version 64, en trois éditions, Lite, Max et Infinity, et Linux en un seul paquet, l'édition Infinity.";

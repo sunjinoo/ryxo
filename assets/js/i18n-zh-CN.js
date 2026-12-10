@@ -1105,3 +1105,8 @@ window.DSX_I18N["zh-CN"] = {
 
 DSX_ZH["Model levels"]="模型级别";
 DSX_ZH["Classes in Infinity"]="Infinity 中的类";
+DSX_ZH["Download build 64"]="下载 64 版";
+DSX_ZH["Build 64 has not yet been run on a Windows machine."]="64 版尚未在 Windows 机器上运行过。";
+DSX_ZH["Linux ships one package, the Infinity edition."]="Linux 只有一个包，即 Infinity 版。";
+DSX_ZH["Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition."]="Windows 64 版有三个版本：Lite、Max 和 Infinity。Linux 只有一个包，即 Infinity 版。";
+DSX_ZH["Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition."]="可以。每个文件都在下载页上，旁边标有大小和 sha256。Windows 64 版有三个版本：Lite、Max 和 Infinity；Linux 只有一个包，即 Infinity 版。";

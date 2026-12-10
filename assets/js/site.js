@@ -699,7 +699,7 @@
                     fig.hidden = true;
                 };
                 img.src = data.shot;
-                img.alt = (data.name || "") + " in the running application";
+                img.alt = (data.name || "") + " theme applied to the desktop";
                 fig.hidden = false;
             } else {
                 img.removeAttribute("src");
