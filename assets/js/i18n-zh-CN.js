@@ -1105,8 +1105,8 @@ window.DSX_I18N["zh-CN"] = {
 
 DSX_ZH["Model levels"]="模型级别";
 DSX_ZH["Classes in Infinity"]="Infinity 中的类";
-DSX_ZH["Download build 64"]="下载 64 版";
 DSX_ZH["Linux ships one package, the Infinity edition."]="Linux 只有一个包，即 Infinity 版。";
-DSX_ZH["Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition."]="Windows 64 版有三个版本：Lite、Max 和 Infinity。Linux 只有一个包，即 Infinity 版。";
-DSX_ZH["Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition."]="可以。每个文件都在下载页上，旁边标有大小和 sha256。Windows 64 版有三个版本：Lite、Max 和 Infinity；Linux 只有一个包，即 Infinity 版。";
-DSX_ZH["Build 64 has been run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU: it installed cleanly, changed a theme in place without closing a window, and answered with its own model at 47.2 tokens a second. It has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and a restart, starting with Windows and the GPU-drawn effects are still untested."]="64 版已在一台 Windows 机器上运行，那是一台 1280x800、无 GPU 的 Windows Server 2025 机器：它干净安装，在原地切换主题且未关闭任何窗口，并用自己的模型以每秒 47.2 个 token 作答。它尚未在 Windows 10 或 11、真实硬件或带 GPU 的机器上运行，重启、随 Windows 启动以及由 GPU 绘制的效果仍未测试。";
+DSX_ZH["Download build 65"]="下载 65 版";
+DSX_ZH["Windows build 65 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition."]="Windows 65 版有三个版本：Lite、Max 和 Infinity。Linux 只有一个包，即 Infinity 版。";
+DSX_ZH["Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 65 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition."]="可以。每个文件都在下载页上，旁边标有大小和 sha256。Windows 65 版有三个版本：Lite、Max 和 Infinity；Linux 只有一个包，即 Infinity 版。";
+DSX_ZH["Build 65 was installed and run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU. The start-with-Windows switch in Settings now writes the same launcher the installer writes, and the app started from that entry. Nothing has been restarted to watch Windows start it at sign-in, it has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and the GPU-drawn effects remain untested."]="65 版已在一台 Windows 机器上安装并运行，那是一台 1280x800、无 GPU 的 Windows Server 2025 机器。设置中的随 Windows 启动开关现在写入与安装程序相同的启动器，应用从该条目启动。没有重启过机器来观察 Windows 在登录时启动它，它尚未在 Windows 10 或 11、真实硬件或带 GPU 的机器上运行，由 GPU 绘制的效果仍未测试。";

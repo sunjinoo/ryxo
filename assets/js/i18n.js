@@ -1,12 +1,13 @@
 window.DSX_I18N = {
 "ar": {
-"Build 64 has been run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU: it installed cleanly, changed a theme in place without closing a window, and answered with its own model at 47.2 tokens a second. It has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and a restart, starting with Windows and the GPU-drawn effects are still untested.": "شُغِّل البناء 64 على جهاز ويندوز واحد، وهو جهاز Windows Server 2025 بدقة 1280x800 ومن دون بطاقة رسوميات: ثُبِّت دون مشاكل، وغيّر الثيم في مكانه من دون إغلاق أي نافذة، وأجاب بنموذجه الخاص بسرعة 47.2 رمزًا في الثانية. لم يُشغَّل على ويندوز 10 أو 11، ولا على جهاز حقيقي، ولا على جهاز ببطاقة رسوميات، وإعادة التشغيل والبدء مع ويندوز والمؤثرات التي ترسمها بطاقة الرسوميات لم تُختبر بعد.",
+"Download build 65": "تنزيل البناء 65",
+"Windows build 65 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "ويندوز بالبناء 65 بثلاث نسخ: Lite و Max و Infinity. ولينكس حزمة واحدة، نسخة Infinity.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 65 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "نعم. كل ملف في صفحة التنزيل، وبجانبه حجمه و sha256. ويندوز بالبناء 65 بثلاث نسخ، Lite و Max و Infinity، ولينكس حزمة واحدة، نسخة Infinity.",
+"Build 65 was installed and run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU. The start-with-Windows switch in Settings now writes the same launcher the installer writes, and the app started from that entry. Nothing has been restarted to watch Windows start it at sign-in, it has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and the GPU-drawn effects remain untested.": "ثُبِّت البناء 65 وشُغِّل على جهاز ويندوز واحد، وهو جهاز Windows Server 2025 بدقة 1280x800 ومن دون بطاقة رسوميات. ومفتاح البدء مع ويندوز في الإعدادات يكتب الآن المشغّل نفسه الذي يكتبه المثبّت، وقد بدأ التطبيق من هذا المدخل. لم تُعَد التشغيل لمراقبة بدء ويندوز له عند تسجيل الدخول، ولم يُشغَّل على ويندوز 10 أو 11، ولا على جهاز حقيقي، ولا على جهاز ببطاقة رسوميات، والمؤثرات التي ترسمها بطاقة الرسوميات لم تُختبر بعد.",
 
 
-"Download build 64": "تنزيل البناء 64",
+
 "Linux ships one package, the Infinity edition.": "لينكس يأتي بحزمة واحدة، نسخة Infinity.",
-"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "ويندوز بالبناء 64 بثلاث نسخ: Lite و Max و Infinity. ولينكس حزمة واحدة، نسخة Infinity.",
-"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "نعم. كل ملف في صفحة التنزيل، وبجانبه حجمه و sha256. ويندوز بالبناء 64 بثلاث نسخ، Lite و Max و Infinity، ولينكس حزمة واحدة، نسخة Infinity.",
 
 "20 skins in the library, each with its own palette, card and navigation treatment, header and hero style and type scale, and the theme catalogue.": "٢٠ سكينًا في المكتبة، لكل واحد لوحته ومعالجة بطاقاته وتنقله ونمط ترويسته وواجهته العلوية ومقياس خطه، وفهرس الثيمات.",
 "20 skins, and the theme catalogue": "20 سكينًا، وفهرس الثيمات",
@@ -656,13 +657,14 @@ window.DSX_I18N = {
 "themes are in the build today, one editor": "ثيمًا في البناء اليوم، ومحرّر واحد"
 },
 "de": {
-"Build 64 has been run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU: it installed cleanly, changed a theme in place without closing a window, and answered with its own model at 47.2 tokens a second. It has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and a restart, starting with Windows and the GPU-drawn effects are still untested.": "Build 64 wurde auf genau einem Windows-Rechner ausgeführt, einem Windows-Server-2025-Rechner mit 1280x800 ohne GPU: Er ließ sich sauber installieren, wechselte ein Theme an Ort und Stelle ohne geschlossenes Fenster und antwortete mit seinem eigenen Modell mit 47,2 Tokens pro Sekunde. Er wurde nicht unter Windows 10 oder 11, auf echter Hardware oder auf einem Rechner mit GPU ausgeführt, und ein Neustart, der Start mit Windows und die GPU-gezeichneten Effekte sind noch ungetestet.",
+"Download build 65": "Build 65 herunterladen",
+"Windows build 65 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, Build 65, in drei Editionen: Lite, Max und Infinity. Linux als ein Paket, die Infinity-Edition.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 65 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Ja. Jede Datei steht auf der Download-Seite, mit ihrer Größe und ihrem sha256 daneben. Windows, Build 65, in drei Editionen, Lite, Max und Infinity, und Linux als ein Paket, die Infinity-Edition.",
+"Build 65 was installed and run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU. The start-with-Windows switch in Settings now writes the same launcher the installer writes, and the app started from that entry. Nothing has been restarted to watch Windows start it at sign-in, it has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and the GPU-drawn effects remain untested.": "Build 65 wurde auf genau einem Windows-Rechner installiert und ausgeführt, einem Windows-Server-2025-Rechner mit 1280x800 ohne GPU. Der Schalter zum Start mit Windows in den Einstellungen schreibt jetzt denselben Launcher, den der Installer schreibt, und die App startete aus diesem Eintrag. Es wurde nichts neu gestartet, um Windows beim Anmelden zuzusehen, er wurde nicht unter Windows 10 oder 11, auf echter Hardware oder auf einem Rechner mit GPU ausgeführt, und die GPU-gezeichneten Effekte bleiben ungetestet.",
 
 
-"Download build 64": "Build 64 herunterladen",
+
 "Linux ships one package, the Infinity edition.": "Linux kommt als ein Paket, die Infinity-Edition.",
-"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, Build 64, in drei Editionen: Lite, Max und Infinity. Linux als ein Paket, die Infinity-Edition.",
-"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Ja. Jede Datei steht auf der Download-Seite, mit ihrer Größe und ihrem sha256 daneben. Windows, Build 64, in drei Editionen, Lite, Max und Infinity, und Linux als ein Paket, die Infinity-Edition.",
 
 "2 files (shards)": "2 Dateien (Teile)",
 "2 packages": "2 Pakete",
@@ -1598,13 +1600,14 @@ window.DSX_I18N = {
 "x86-64 with SSE2": "x86-64 mit SSE2"
 },
 "es": {
-"Build 64 has been run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU: it installed cleanly, changed a theme in place without closing a window, and answered with its own model at 47.2 tokens a second. It has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and a restart, starting with Windows and the GPU-drawn effects are still untested.": "La compilación 64 se ha ejecutado en una sola máquina Windows, una máquina Windows Server 2025 a 1280x800 sin GPU: se instaló limpiamente, cambió un tema en el sitio sin cerrar ninguna ventana y respondió con su propio modelo a 47,2 tokens por segundo. No se ha ejecutado en Windows 10 ni 11, ni en hardware real ni en una máquina con GPU, y un reinicio, el arranque con Windows y los efectos dibujados por la GPU siguen sin probarse.",
+"Download build 65": "Descargar la compilación 65",
+"Windows build 65 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, compilación 65, en tres ediciones: Lite, Max e Infinity. Linux en un solo paquete, la edición Infinity.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 65 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Sí. Cada archivo está en la página de descarga, con su tamaño y su sha256 al lado. Windows, compilación 65, en tres ediciones, Lite, Max e Infinity, y Linux en un solo paquete, la edición Infinity.",
+"Build 65 was installed and run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU. The start-with-Windows switch in Settings now writes the same launcher the installer writes, and the app started from that entry. Nothing has been restarted to watch Windows start it at sign-in, it has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and the GPU-drawn effects remain untested.": "La compilación 65 se instaló y se ejecutó en una sola máquina Windows, una máquina Windows Server 2025 a 1280x800 sin GPU. El interruptor de iniciar con Windows en Configuración ahora escribe el mismo lanzador que escribe el instalador, y la aplicación arrancó desde esa entrada. No se ha reiniciado nada para ver a Windows iniciarla al iniciar sesión, no se ha ejecutado en Windows 10 ni 11, ni en hardware real ni en una máquina con GPU, y los efectos dibujados por la GPU siguen sin probarse.",
 
 
-"Download build 64": "Descargar la compilación 64",
+
 "Linux ships one package, the Infinity edition.": "Linux se entrega en un solo paquete, la edición Infinity.",
-"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, compilación 64, en tres ediciones: Lite, Max e Infinity. Linux en un solo paquete, la edición Infinity.",
-"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Sí. Cada archivo está en la página de descarga, con su tamaño y su sha256 al lado. Windows, compilación 64, en tres ediciones, Lite, Max e Infinity, y Linux en un solo paquete, la edición Infinity.",
 
 "2 files (shards)": "2 archivos (fragmentos)",
 "2 packages": "2 paquetes",
@@ -2540,13 +2543,14 @@ window.DSX_I18N = {
 "x86-64 with SSE2": "x86-64 con SSE2"
 },
 "fr": {
-"Build 64 has been run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU: it installed cleanly, changed a theme in place without closing a window, and answered with its own model at 47.2 tokens a second. It has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and a restart, starting with Windows and the GPU-drawn effects are still untested.": "La version 64 a été exécutée sur une seule machine Windows, une machine Windows Server 2025 en 1280x800 sans GPU : elle s'est installée proprement, a changé de thème sur place sans fermer de fenêtre, et a répondu avec son propre modèle à 47,2 jetons par seconde. Elle n'a pas été exécutée sur Windows 10 ou 11, sur du matériel réel ni sur une machine avec GPU, et un redémarrage, le démarrage avec Windows et les effets dessinés par le GPU ne sont pas encore testés.",
+"Download build 65": "Télécharger la version 65",
+"Windows build 65 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, version 65, en trois éditions : Lite, Max et Infinity. Linux en un seul paquet, l'édition Infinity.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 65 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Oui. Chaque fichier est sur la page de téléchargement, avec sa taille et son sha256 à côté. Windows, version 65, en trois éditions, Lite, Max et Infinity, et Linux en un seul paquet, l'édition Infinity.",
+"Build 65 was installed and run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU. The start-with-Windows switch in Settings now writes the same launcher the installer writes, and the app started from that entry. Nothing has been restarted to watch Windows start it at sign-in, it has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and the GPU-drawn effects remain untested.": "La version 65 a été installée et exécutée sur une seule machine Windows, une machine Windows Server 2025 en 1280x800 sans GPU. Le commutateur de démarrage avec Windows dans les Paramètres écrit désormais le même lanceur que l'installateur, et l'application a démarré depuis cette entrée. Rien n'a été redémarré pour regarder Windows la lancer à l'ouverture de session, elle n'a pas été exécutée sur Windows 10 ou 11, sur du matériel réel ni sur une machine avec GPU, et les effets dessinés par le GPU restent non testés.",
 
 
-"Download build 64": "Télécharger la version 64",
+
 "Linux ships one package, the Infinity edition.": "Linux est livré en un seul paquet, l'édition Infinity.",
-"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, version 64, en trois éditions : Lite, Max et Infinity. Linux en un seul paquet, l'édition Infinity.",
-"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Oui. Chaque fichier est sur la page de téléchargement, avec sa taille et son sha256 à côté. Windows, version 64, en trois éditions, Lite, Max et Infinity, et Linux en un seul paquet, l'édition Infinity.",
 
 "2 files (shards)": "2 fichiers (fragments)",
 "2 packages": "2 paquets",
@@ -3482,13 +3486,14 @@ window.DSX_I18N = {
 "x86-64 with SSE2": "x86-64 avec SSE2"
 },
 "pt-BR": {
-"Build 64 has been run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU: it installed cleanly, changed a theme in place without closing a window, and answered with its own model at 47.2 tokens a second. It has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and a restart, starting with Windows and the GPU-drawn effects are still untested.": "A compilação 64 foi executada em uma única máquina Windows, uma máquina Windows Server 2025 em 1280x800 sem GPU: instalou limpa, trocou um tema no lugar sem fechar nenhuma janela e respondeu com o próprio modelo a 47,2 tokens por segundo. Ela não foi executada no Windows 10 ou 11, em hardware real nem em uma máquina com GPU, e reiniciar, iniciar com o Windows e os efeitos desenhados pela GPU ainda não foram testados.",
+"Download build 65": "Baixar a compilação 65",
+"Windows build 65 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, compilação 65, em três edições: Lite, Max e Infinity. Linux em um único pacote, a edição Infinity.",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 65 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Sim. Cada arquivo está na página de download, com o tamanho e o sha256 ao lado. Windows, compilação 65, em três edições, Lite, Max e Infinity, e Linux em um único pacote, a edição Infinity.",
+"Build 65 was installed and run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU. The start-with-Windows switch in Settings now writes the same launcher the installer writes, and the app started from that entry. Nothing has been restarted to watch Windows start it at sign-in, it has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and the GPU-drawn effects remain untested.": "A compilação 65 foi instalada e executada em uma única máquina Windows, uma máquina Windows Server 2025 em 1280x800 sem GPU. A opção de iniciar com o Windows nas Configurações agora grava o mesmo lançador que o instalador grava, e o aplicativo iniciou a partir dessa entrada. Nada foi reiniciado para ver o Windows iniciá-lo ao entrar, ela não foi executada no Windows 10 ou 11, em hardware real nem em uma máquina com GPU, e os efeitos desenhados pela GPU continuam sem teste.",
 
 
-"Download build 64": "Baixar a compilação 64",
+
 "Linux ships one package, the Infinity edition.": "O Linux vem em um único pacote, a edição Infinity.",
-"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, compilação 64, em três edições: Lite, Max e Infinity. Linux em um único pacote, a edição Infinity.",
-"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Sim. Cada arquivo está na página de download, com o tamanho e o sha256 ao lado. Windows, compilação 64, em três edições, Lite, Max e Infinity, e Linux em um único pacote, a edição Infinity.",
 
 "1 file": "1 arquivo",
 "1 file today": "1 arquivo hoje",
@@ -4593,13 +4598,14 @@ window.DSX_I18N = {
 "كل ما يوصف هنا هو البناء الذي يأتي باسم": "Tudo o que está descrito aqui é a compilação que sai como"
 },
 "zh-CN": {
-"Build 64 has been run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU: it installed cleanly, changed a theme in place without closing a window, and answered with its own model at 47.2 tokens a second. It has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and a restart, starting with Windows and the GPU-drawn effects are still untested.": "64 版已在一台 Windows 机器上运行，那是一台 1280x800、无 GPU 的 Windows Server 2025 机器：它干净安装，在原地切换主题且未关闭任何窗口，并用自己的模型以每秒 47.2 个 token 作答。它尚未在 Windows 10 或 11、真实硬件或带 GPU 的机器上运行，重启、随 Windows 启动以及由 GPU 绘制的效果仍未测试。",
+"Download build 65": "下载 65 版",
+"Windows build 65 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows 65 版有三个版本：Lite、Max 和 Infinity。Linux 只有一个包，即 Infinity 版。",
+"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 65 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "可以。每个文件都在下载页上，旁边标有大小和 sha256。Windows 65 版有三个版本：Lite、Max 和 Infinity；Linux 只有一个包，即 Infinity 版。",
+"Build 65 was installed and run on one Windows machine, a Windows Server 2025 runner at 1280x800 with no GPU. The start-with-Windows switch in Settings now writes the same launcher the installer writes, and the app started from that entry. Nothing has been restarted to watch Windows start it at sign-in, it has not been run on Windows 10 or 11, on real hardware or on a machine with a GPU, and the GPU-drawn effects remain untested.": "65 版已在一台 Windows 机器上安装并运行，那是一台 1280x800、无 GPU 的 Windows Server 2025 机器。设置中的随 Windows 启动开关现在写入与安装程序相同的启动器，应用从该条目启动。没有重启过机器来观察 Windows 在登录时启动它，它尚未在 Windows 10 或 11、真实硬件或带 GPU 的机器上运行，由 GPU 绘制的效果仍未测试。",
 
 
-"Download build 64": "下载 64 版",
+
 "Linux ships one package, the Infinity edition.": "Linux 只有一个包，即 Infinity 版。",
-"Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows 64 版有三个版本：Lite、Max 和 Infinity。Linux 只有一个包，即 Infinity 版。",
-"Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "可以。每个文件都在下载页上，旁边标有大小和 sha256。Windows 64 版有三个版本：Lite、Max 和 Infinity；Linux 只有一个包，即 Infinity 版。",
 
 "1 file": "1 个文件",
 "1 file today": "今天 1 个文件",
