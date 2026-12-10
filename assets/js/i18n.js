@@ -1,7 +1,8 @@
 window.DSX_I18N = {
 "ar": {
+"Build 64 has been run on Windows Server 2025 Datacenter 24H2 at 1280x800 with no GPU: a clean install, a theme change applied in place with no window closed, the shipped model answering at 47.2 tokens per second, and a damaged runtime file repaired by re-running Setup. It has not been run on Windows 10 or 11, on real hardware, or on a machine with a GPU, and a Windows restart, autostart writing an entry, GPU rendering and typing into the assistant page are untested.": "شُغِّل البناء 64 على Windows Server 2025 Datacenter 24H2 بدقة 1280x800 وبدون كرت رسوميات: تثبيت نظيف، وتغيير ثيم طُبِّق في مكانه دون إغلاق أي نافذة، والنموذج المرفق يجيب بـ 47.2 رمزًا في الثانية، وملف تشغيل تالف أُصلح بإعادة تشغيل Setup. لم يُشغَّل على ويندوز 10 أو 11، ولا على جهاز حقيقي، ولا على جهاز بكرت رسوميات، ولم تُختبر بعد إعادة تشغيل ويندوز، ولا كتابة مدخل في بدء التشغيل التلقائي، ولا التصيير بالكرت، ولا الكتابة في صفحة المساعد.",
+
 "Download build 64": "تنزيل البناء 64",
-"Build 64 has not yet been run on a Windows machine.": "لم يُشغَّل البناء 64 على جهاز ويندوز حتى الآن.",
 "Linux ships one package, the Infinity edition.": "لينكس يأتي بحزمة واحدة، نسخة Infinity.",
 "Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "ويندوز بالبناء 64 بثلاث نسخ: Lite و Max و Infinity. ولينكس حزمة واحدة، نسخة Infinity.",
 "Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "نعم. كل ملف في صفحة التنزيل، وبجانبه حجمه و sha256. ويندوز بالبناء 64 بثلاث نسخ، Lite و Max و Infinity، ولينكس حزمة واحدة، نسخة Infinity.",
@@ -654,8 +655,9 @@ window.DSX_I18N = {
 "themes are in the build today, one editor": "ثيمًا في البناء اليوم، ومحرّر واحد"
 },
 "de": {
+"Build 64 has been run on Windows Server 2025 Datacenter 24H2 at 1280x800 with no GPU: a clean install, a theme change applied in place with no window closed, the shipped model answering at 47.2 tokens per second, and a damaged runtime file repaired by re-running Setup. It has not been run on Windows 10 or 11, on real hardware, or on a machine with a GPU, and a Windows restart, autostart writing an entry, GPU rendering and typing into the assistant page are untested.": "Build 64 wurde auf Windows Server 2025 Datacenter 24H2 mit 1280x800 ohne GPU ausgeführt: eine saubere Installation, ein Theme-Wechsel an Ort und Stelle ohne geschlossenes Fenster, das mitgelieferte Modell antwortet mit 47,2 Tokens pro Sekunde, und eine beschädigte Laufzeitdatei wurde durch erneutes Ausführen von Setup repariert. Er wurde nicht unter Windows 10 oder 11, auf echter Hardware oder auf einem Rechner mit GPU ausgeführt, und ein Windows-Neustart, das Schreiben eines Autostart-Eintrags, GPU-Rendering und Tippen auf der Assistenten-Seite sind noch ungetestet.",
+
 "Download build 64": "Build 64 herunterladen",
-"Build 64 has not yet been run on a Windows machine.": "Build 64 wurde noch nicht auf einem Windows-Rechner ausgeführt.",
 "Linux ships one package, the Infinity edition.": "Linux kommt als ein Paket, die Infinity-Edition.",
 "Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, Build 64, in drei Editionen: Lite, Max und Infinity. Linux als ein Paket, die Infinity-Edition.",
 "Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Ja. Jede Datei steht auf der Download-Seite, mit ihrer Größe und ihrem sha256 daneben. Windows, Build 64, in drei Editionen, Lite, Max und Infinity, und Linux als ein Paket, die Infinity-Edition.",
@@ -1594,8 +1596,9 @@ window.DSX_I18N = {
 "x86-64 with SSE2": "x86-64 mit SSE2"
 },
 "es": {
+"Build 64 has been run on Windows Server 2025 Datacenter 24H2 at 1280x800 with no GPU: a clean install, a theme change applied in place with no window closed, the shipped model answering at 47.2 tokens per second, and a damaged runtime file repaired by re-running Setup. It has not been run on Windows 10 or 11, on real hardware, or on a machine with a GPU, and a Windows restart, autostart writing an entry, GPU rendering and typing into the assistant page are untested.": "La compilación 64 se ha ejecutado en Windows Server 2025 Datacenter 24H2 a 1280x800 sin GPU: una instalación limpia, un cambio de tema aplicado en el sitio sin cerrar ninguna ventana, el modelo incluido respondiendo a 47,2 tokens por segundo, y un archivo de ejecución dañado reparado al volver a ejecutar Setup. No se ha ejecutado en Windows 10 ni 11, ni en hardware real, ni en una máquina con GPU, y un reinicio de Windows, la escritura de una entrada de inicio automático, el renderizado por GPU y la escritura en la página del asistente siguen sin probarse.",
+
 "Download build 64": "Descargar la compilación 64",
-"Build 64 has not yet been run on a Windows machine.": "La compilación 64 todavía no se ha ejecutado en una máquina Windows.",
 "Linux ships one package, the Infinity edition.": "Linux se entrega en un solo paquete, la edición Infinity.",
 "Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, compilación 64, en tres ediciones: Lite, Max e Infinity. Linux en un solo paquete, la edición Infinity.",
 "Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Sí. Cada archivo está en la página de descarga, con su tamaño y su sha256 al lado. Windows, compilación 64, en tres ediciones, Lite, Max e Infinity, y Linux en un solo paquete, la edición Infinity.",
@@ -2534,8 +2537,9 @@ window.DSX_I18N = {
 "x86-64 with SSE2": "x86-64 con SSE2"
 },
 "fr": {
+"Build 64 has been run on Windows Server 2025 Datacenter 24H2 at 1280x800 with no GPU: a clean install, a theme change applied in place with no window closed, the shipped model answering at 47.2 tokens per second, and a damaged runtime file repaired by re-running Setup. It has not been run on Windows 10 or 11, on real hardware, or on a machine with a GPU, and a Windows restart, autostart writing an entry, GPU rendering and typing into the assistant page are untested.": "La version 64 a été exécutée sur Windows Server 2025 Datacenter 24H2 en 1280x800 sans GPU : une installation propre, un changement de thème appliqué sur place sans fermer de fenêtre, le modèle fourni répondant à 47,2 jetons par seconde, et un fichier d'exécution endommagé réparé en relançant Setup. Elle n'a pas été exécutée sur Windows 10 ou 11, sur du matériel réel, ni sur une machine avec GPU, et un redémarrage de Windows, l'écriture d'une entrée au démarrage automatique, le rendu GPU et la saisie dans la page de l'assistant ne sont pas encore testés.",
+
 "Download build 64": "Télécharger la version 64",
-"Build 64 has not yet been run on a Windows machine.": "La version 64 n'a pas encore été exécutée sur une machine Windows.",
 "Linux ships one package, the Infinity edition.": "Linux est livré en un seul paquet, l'édition Infinity.",
 "Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, version 64, en trois éditions : Lite, Max et Infinity. Linux en un seul paquet, l'édition Infinity.",
 "Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Oui. Chaque fichier est sur la page de téléchargement, avec sa taille et son sha256 à côté. Windows, version 64, en trois éditions, Lite, Max et Infinity, et Linux en un seul paquet, l'édition Infinity.",
@@ -3474,8 +3478,9 @@ window.DSX_I18N = {
 "x86-64 with SSE2": "x86-64 avec SSE2"
 },
 "pt-BR": {
+"Build 64 has been run on Windows Server 2025 Datacenter 24H2 at 1280x800 with no GPU: a clean install, a theme change applied in place with no window closed, the shipped model answering at 47.2 tokens per second, and a damaged runtime file repaired by re-running Setup. It has not been run on Windows 10 or 11, on real hardware, or on a machine with a GPU, and a Windows restart, autostart writing an entry, GPU rendering and typing into the assistant page are untested.": "A compilação 64 foi executada no Windows Server 2025 Datacenter 24H2 em 1280x800 sem GPU: uma instalação limpa, uma troca de tema aplicada no lugar sem fechar nenhuma janela, o modelo incluído respondendo a 47,2 tokens por segundo, e um arquivo de runtime danificado reparado ao rodar o Setup de novo. Ela não foi executada no Windows 10 ou 11, em hardware real, nem em uma máquina com GPU, e reiniciar o Windows, gravar uma entrada de inicialização automática, a renderização por GPU e digitar na página do assistente ainda não foram testados.",
+
 "Download build 64": "Baixar a compilação 64",
-"Build 64 has not yet been run on a Windows machine.": "A compilação 64 ainda não foi executada em uma máquina Windows.",
 "Linux ships one package, the Infinity edition.": "O Linux vem em um único pacote, a edição Infinity.",
 "Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows, compilação 64, em três edições: Lite, Max e Infinity. Linux em um único pacote, a edição Infinity.",
 "Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "Sim. Cada arquivo está na página de download, com o tamanho e o sha256 ao lado. Windows, compilação 64, em três edições, Lite, Max e Infinity, e Linux em um único pacote, a edição Infinity.",
@@ -4583,8 +4588,9 @@ window.DSX_I18N = {
 "كل ما يوصف هنا هو البناء الذي يأتي باسم": "Tudo o que está descrito aqui é a compilação que sai como"
 },
 "zh-CN": {
+"Build 64 has been run on Windows Server 2025 Datacenter 24H2 at 1280x800 with no GPU: a clean install, a theme change applied in place with no window closed, the shipped model answering at 47.2 tokens per second, and a damaged runtime file repaired by re-running Setup. It has not been run on Windows 10 or 11, on real hardware, or on a machine with a GPU, and a Windows restart, autostart writing an entry, GPU rendering and typing into the assistant page are untested.": "64 版已在 Windows Server 2025 Datacenter 24H2、1280x800、无 GPU 的机器上运行：干净安装，主题切换在原窗口内直接生效、未关闭任何窗口，随包模型以每秒 47.2 个 token 回答，一个损坏的运行时文件通过重新运行 Setup 修复。它尚未在 Windows 10 或 11、真实硬件或带 GPU 的机器上运行，Windows 重启、开机自启写入条目、GPU 渲染以及助手页面中的输入仍未测试。",
+
 "Download build 64": "下载 64 版",
-"Build 64 has not yet been run on a Windows machine.": "64 版尚未在 Windows 机器上运行过。",
 "Linux ships one package, the Infinity edition.": "Linux 只有一个包，即 Infinity 版。",
 "Windows build 64 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition.": "Windows 64 版有三个版本：Lite、Max 和 Infinity。Linux 只有一个包，即 Infinity 版。",
 "Yes. Every file is on the download page with its size and its sha256 beside it. Windows build 64 comes in three editions, Lite, Max and Infinity, and Linux ships one package, the Infinity edition.": "可以。每个文件都在下载页上，旁边标有大小和 sha256。Windows 64 版有三个版本：Lite、Max 和 Infinity；Linux 只有一个包，即 Infinity 版。",
