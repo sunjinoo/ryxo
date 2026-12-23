@@ -1114,3 +1114,4 @@ DSX_PT["Windows 2.5.3 in three editions: Lite, Max and Infinity. Linux ships one
 DSX_PT["Download build 2.5.3"]="Baixar a compilação 2.5.3"
 DSX_PT["Windows 2.5.4 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition."]="Windows, compilação 2.5.4, em três edições: Lite, Max e Infinity. Linux em um único pacote, a edição Infinity."
 DSX_PT["Download build 2.5.4"]="Baixar a compilação 2.5.4"
+DSX_PT["Download RYXO AI 2026-12-11.9"]="Baixar RYXO AI 2026-12-11.9"

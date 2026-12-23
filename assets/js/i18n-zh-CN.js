@@ -1114,3 +1114,4 @@ DSX_ZH["Windows 2.5.3 in three editions: Lite, Max and Infinity. Linux ships one
 DSX_ZH["Download build 2.5.3"]="下载 2.5.3 版"
 DSX_ZH["Windows 2.5.4 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition."]="Windows 2.5.4 版有三个版本：Lite、Max 和 Infinity。Linux 只有一个包，即 Infinity 版。"
 DSX_ZH["Download build 2.5.4"]="下载 2.5.4 版"
+DSX_ZH["Download RYXO AI 2026-12-11.9"]="下载 RYXO AI 2026-12-11.9"

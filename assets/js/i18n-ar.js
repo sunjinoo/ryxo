@@ -660,3 +660,4 @@ DSX_AR["Windows 2.5.3 in three editions: Lite, Max and Infinity. Linux ships one
 DSX_AR["Download build 2.5.3"]="تنزيل البناء 2.5.3"
 DSX_AR["Windows 2.5.4 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition."]="ويندوز بالبناء 2.5.4 بثلاث نسخ: Lite و Max و Infinity. ولينكس حزمة واحدة، نسخة Infinity."
 DSX_AR["Download build 2.5.4"]="تنزيل البناء 2.5.4"
+DSX_AR["Download RYXO AI 2026-12-11.9"]="تنزيل RYXO AI 2026-12-11.9"

@@ -945,3 +945,4 @@ DSX_FR["Windows 2.5.3 in three editions: Lite, Max and Infinity. Linux ships one
 DSX_FR["Download build 2.5.3"]="Télécharger la version 2.5.3"
 DSX_FR["Windows 2.5.4 in three editions: Lite, Max and Infinity. Linux ships one package, the Infinity edition."]="Windows, version 2.5.4, en trois éditions : Lite, Max et Infinity. Linux en un seul paquet, l'édition Infinity."
 DSX_FR["Download build 2.5.4"]="Télécharger la version 2.5.4"
+DSX_FR["Download RYXO AI 2026-12-11.9"]="Télécharger RYXO AI 2026-12-11.9"
